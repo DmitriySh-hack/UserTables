@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/UserTables/static/css/main.c4ac73ba.css",
+    "main.js": "/UserTables/static/js/main.48b906de.js",
+    "index.html": "/UserTables/index.html",
+    "main.c4ac73ba.css.map": "/UserTables/static/css/main.c4ac73ba.css.map",
+    "main.48b906de.js.map": "/UserTables/static/js/main.48b906de.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4ac73ba.css",
+    "static/js/main.48b906de.js"
+  ]
+}
